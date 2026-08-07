@@ -1,25 +1,30 @@
-# Data Scientist, Bionics Engineer & Educator
+# Hi, I'm Mariano 👋
+ 
+I build things at the intersection of AI, education, and creativity. Bionics engineer by training, and curious about many things: software, game development, science, psychology, pedagogy, and how people and machines learn.
+ 
+Most of my time goes into designing and leading AI systems: agents that read, reason, and turn unstructured technical information into something usable. The rest goes into building things from scratch — a learning brand for the youth, a blog, video pipelines, whatever idea won't leave me alone that week.
+ 
+## What drives me
+ 
+* Turning ideas into things that exist — products, content, tools, experiments
+* Agentic AI: designing agents that can actually reason through complex, technical work
+* Teaching — I've spent years making programming, electronics, and math click, for people who thought those subjects weren't for them, and for those eager to learn beyond what they got in school
+* The overlap between engineering, storytelling, and design — I think the best explanations are also the best-made ones
 
-I am a data scientist with Bionics Engineering background and knowledge on machine learning, data analysis and visualization technologies. I am passionate in Artificial Intelligence as a tool to create meaningful solutions to complex problems. Furthermore, I have a curious and creative personality that keeps updated and learning about the current AI landscape and its trends.
+## How I build
+ 
+* Agentic AI & LLMs: agent design, prompt engineering, evaluation, working across Claude, Gemini, and OpenAI models
+* Python: FastAPI, data pipelines, automation, ETL
+* Machine learning & data science: scikit-learn, PyTorch, TensorFlow, NumPy, Pandas
+* Computer vision (OpenCV) and NLP (sentiment analysis, OCR)
+* Cloud & infra: GCP, AWS, Azure, Linux, Git, CI/CD
+* SQL: PostgreSQL, MySQL
+* Visualization: Plotly, Streamlit, Tableau
+* Leading small teams: KPIs/OKRs, agile delivery, mentoring
 
-## Skills
-
-* Clean, transform, merge and visualize data with Python using NumPy, Pandas, Matplotlib, Seaborn, Altair, Plotly, etc...
-* Experience with implementing machine learning algorithms (Scikit-learn, PyTorch and TensorFlow) to create clusters, models and to detect underlying patterns in data.
-* Develop data pipelines: extract, transform and load (ETL’s).
-* Knowledge in SQL (MySQL, PostgreSQL and Firebird).
-* Conformable in working with version control (GIT).
-* Understanding of Clould Technologies (AWS and Azure) and Linux.
-* Experience with agile development, methodologies and tools such as scrum, kanban, Jira, stand-ups, sprint planning.
-* Define and measure metrics (KPI’s, OKR’s) to make data-driven decisions to reach specific objectives and raise productivity.
-* Turn data into interactive easy-to use data visualizations, dashboards, reports and presentations with Tableau and Streamlit.
-* Hands-on experience in computer vision (OpenCV) and natural language processing NLP (sentiment analysis using textblob and OCR using tesseract)
-* Excellent skills in mathematics (calculus, linear algebra, statistics).
-* Solid understanding of object-oriented programming in Python
-
-## Interests
-
-I also enjoy board games, education, photography, traveling, swimming and good storytelling. Send me a message if you want to talk about any of those things!
+## Outside of code
+ 
+Education, content creation, film, photography, math, and maker/electronics projects — usually a few of these at once. I'm training toward climbing 7A outdoors and swimming a 5K open water. Always up for talking about any of the above — send me a message.
 
 ## Contact
 
