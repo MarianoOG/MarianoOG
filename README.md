@@ -1,15 +1,15 @@
-# Hi, I'm Mariano 👋
- 
-I build things at the intersection of AI, education, and creativity. Bionics engineer by training, and curious about many things: software, game development, science, psychology, pedagogy, and how people and machines learn.
- 
-Most of my time goes into designing and leading AI systems: agents that read, reason, and turn unstructured technical information into something usable. The rest goes into building things from scratch — a learning brand for the youth, a blog, video pipelines, whatever idea won't leave me alone that week.
- 
+# Hi, I'm Mariano
+
+I'm a bionics engineer who loves to learn. I help curious people understand the technology they already use, one question at a time and in plain words. You don't need to be technical, only curious.
+
+I do it through my [free newsletter](https://marianoog.com), my blog, and the videos, apps and tools I make myself. I share what I learn along the way, mistakes included.
+
 ## What drives me
- 
-* Turning ideas into things that exist — products, content, tools, experiments
-* Agentic AI: designing agents that can actually reason through complex, technical work
-* Teaching — I've spent years making programming, electronics, and math click, for people who thought those subjects weren't for them, and for those eager to learn beyond what they got in school
-* The overlap between engineering, storytelling, and design — I think the best explanations are also the best-made ones
+
+* Curiosity: the more I learn about how technology works, the more wonder I find in it
+* Teaching: I've spent years making programming, electronics, and math click, for people who thought those subjects weren't for them, and for those eager to learn beyond what they got in school
+* Building: I design AI agents that read, reason, and turn complicated technical information into something people can use, so when I write about AI, it comes from building it
+* The overlap between engineering, storytelling, and design: I think the best explanations are also the best-made ones
 
 ## How I build
  
@@ -23,8 +23,8 @@ Most of my time goes into designing and leading AI systems: agents that read, re
 * Leading small teams: KPIs/OKRs, agile delivery, mentoring
 
 ## Outside of code
- 
-Education, content creation, film, photography, math, and maker/electronics projects — usually a few of these at once. I'm training toward climbing 7A outdoors and swimming a 5K open water. Always up for talking about any of the above — send me a message.
+
+I'm curious about many things: games, science, psychology, film, photography, design, and how people and machines learn. Away from the screen, I climb and swim. Always up for talking about any of it, so send me a message.
 
 ## Contact
 
