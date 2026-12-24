@@ -2,7 +2,7 @@
  
 I build things at the intersection of AI, education, and creativity. Bionics engineer by training, and curious about many things: software, game development, science, psychology, pedagogy, and how people and machines learn.
  
-Most of my time goes into designing and leading AI systems: agents that read, reason, and turn unstructured technical information into something usable. The rest goes into building things from scratch — a learning brand for the youth, a blog, video pipelines, whatever idea won't leave me alone that week.
+I design and lead AI systems: agents that read, reason, and turn unstructured technical information into something usable. I also build my own things in public, for people who are both technical and creative: animated explainers about how technology works, a blog, video pipelines, open-source tools, whatever idea won't leave me alone that week.
  
 ## What drives me
  
@@ -24,7 +24,7 @@ Most of my time goes into designing and leading AI systems: agents that read, re
 
 ## Outside of code
  
-Education, content creation, film, photography, math, and maker/electronics projects — usually a few of these at once. I'm training toward climbing 7A outdoors and swimming a 5K open water. Always up for talking about any of the above — send me a message.
+Education, content creation, film, photography, math, and maker/electronics projects — usually a few of these at once. I'm training toward climbing 7A outdoors. Always up for talking about any of the above — send me a message.
 
 ## Contact
 
