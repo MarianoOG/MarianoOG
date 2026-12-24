@@ -1,8 +1,8 @@
-# Hi, I'm Mariano 👋
+# Hi, I'm Mariano
 
 I'm a bionics engineer who loves to learn. I help curious people understand the technology they already use, one question at a time and in plain words. You don't need to be technical, only curious.
 
-I do it through my [free newsletter](https://marianoog.com/about), my blog, and the videos, apps and tools I make myself. I share what I learn along the way, mistakes included.
+I do it through my [free newsletter](https://marianoog.com), my blog, and the videos, apps and tools I make myself. I share what I learn along the way, mistakes included.
 
 ## What drives me
 
