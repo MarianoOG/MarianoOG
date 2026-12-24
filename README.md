@@ -1,14 +1,12 @@
 # Hi, I'm Mariano 👋
 
-**Less fear of technology, more wonder.**
-
 I'm a bionics engineer who loves to learn. I help curious people understand the technology they already use, one question at a time and in plain words. You don't need to be technical, only curious.
 
 I do it through my [free newsletter](https://marianoog.com/about), my blog, and the videos, apps and tools I make myself. I share what I learn along the way, mistakes included.
 
 ## What drives me
 
-* Wonder: there's always a bit of fear when people talk about technology, and for me it's mostly the opposite
+* Curiosity: the more I learn about how technology works, the more wonder I find in it
 * Teaching: I've spent years making programming, electronics, and math click, for people who thought those subjects weren't for them, and for those eager to learn beyond what they got in school
 * Building: I design AI agents that read, reason, and turn complicated technical information into something people can use, so when I write about AI, it comes from building it
 * The overlap between engineering, storytelling, and design: I think the best explanations are also the best-made ones
